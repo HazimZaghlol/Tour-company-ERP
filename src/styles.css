@@ -1,0 +1,219 @@
+@import url("https://fonts.googleapis.com/css2?family=Noto+Sans+Arabic:wght@300;400;500;600;700&display=swap");
+@import "tailwindcss";
+
+@plugin "tailwindcss-animate";
+
+@custom-variant dark (&:is(.dark *));
+
+:root {
+  --background: oklch(1 0 0);
+  --foreground: oklch(0.1397 0.1765 266.0768);
+  --card: oklch(1 0 0);
+  --card-foreground: oklch(0.1397 0.1765 266.0768);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.1397 0.1765 266.0768);
+  --primary: oklch(0.5448 0.2018 265.9341);
+  --primary-foreground: oklch(0.9793 0.0185 251.1425);
+  --secondary: oklch(0.9639 0.0073 250.6977);
+  --secondary-foreground: oklch(0.2242 0.0651 267.8778);
+  --muted: oklch(0.9639 0.0073 250.6977);
+  --muted-foreground: oklch(0.5176 0.0341 259.1313);
+  --accent: oklch(0.9639 0.0073 250.6977);
+  --accent-foreground: oklch(0.2242 0.0651 267.8778);
+  --destructive: oklch(0.6275 0.2431 22.8581);
+  --destructive-foreground: oklch(0.9793 0.0185 251.1425);
+  --border: oklch(0.9396 0.0127 251.0272);
+  --input: oklch(0.9396 0.0127 251.0272);
+  --ring: oklch(0.5448 0.2018 265.9341);
+  --radius: 0.5rem;
+  --sidebar: oklch(0.9848 0 0);
+  --sidebar-foreground: oklch(0.2907 0.0128 259.9319);
+  --sidebar-primary: oklch(0.1035 0.0044 262.1702);
+  --sidebar-primary-foreground: oklch(0.9935 0 0);
+  --sidebar-accent: oklch(0.9729 0.0049 262.0891);
+  --sidebar-accent-foreground: oklch(0.1035 0.0044 262.1702);
+  --sidebar-border: oklch(0.9361 0.0125 240.0161);
+  --sidebar-ring: oklch(0.5716 0.2152 264.6811);
+  --chart-1: oklch(0.646 0.222 41.116);
+  --chart-2: oklch(0.6 0.118 184.704);
+  --chart-3: oklch(0.398 0.07 227.392);
+  --chart-4: oklch(0.828 0.189 84.429);
+  --chart-5: oklch(0.769 0.188 70.08);
+  --color-tourism-blue: #0ea5e9;
+  --color-tourism-gold: #f59e0b;
+  --color-tourism-green: #10b981;
+  --color-tourism-orange: #f97316;
+  --color-tourism-purple: #8b5cf6;
+}
+
+.dark {
+  --background: oklch(0.1363 0.0364 259.2);
+  --foreground: oklch(0.9823 0.005 255.9);
+
+  --card: oklch(0.1363 0.0364 259.2);
+  --card-foreground: oklch(0.9823 0.005 255.9);
+
+  --popover: oklch(0.1363 0.0364 259.2);
+  --popover-foreground: oklch(0.9823 0.005 255.9);
+
+  --primary: oklch(0.6459 0.233 269.9);
+  --primary-foreground: oklch(0.1705 0.027 282.5);
+
+  --secondary: oklch(0.2361 0.052 269.9);
+  --secondary-foreground: oklch(0.9823 0.005 255.9);
+
+  --muted: oklch(0.2361 0.052 269.9);
+  --muted-foreground: oklch(0.6862 0.045 255.1);
+
+  --accent: oklch(0.2361 0.052 269.9);
+  --accent-foreground: oklch(0.9823 0.005 255.9);
+
+  --destructive: oklch(0.4078 0.164 20.6);
+  --destructive-foreground: oklch(0.9823 0.005 255.9);
+
+  --border: oklch(0.2361 0.052 269.9);
+  --input: oklch(0.2361 0.052 269.9);
+  --ring: oklch(0.8573 0.061 251.5);
+
+  --sidebar: oklch(21%, 1.5%, 285.885%);
+  --sidebar-foreground: oklch(0.961 0.004 266.4);
+  --sidebar-primary: oklch(0.536 0.19 270.3);
+  --sidebar-primary-foreground: oklch(1 0 0);
+  --sidebar-accent: oklch(0.2178 0.012 266.4);
+  --sidebar-accent-foreground: oklch(0.961 0.004 266.4);
+  --sidebar-border: oklch(0.2178 0.012 266.4);
+  --sidebar-ring: oklch(0.6459 0.233 269.9);
+  --chart-1: oklch(0.488 0.243 264.376);
+  --chart-2: oklch(0.696 0.17 162.48);
+  --chart-3: oklch(0.769 0.188 70.08);
+  --chart-4: oklch(0.627 0.265 303.9);
+  --chart-5: oklch(0.645 0.246 16.439);
+  --color-tourism-blue: #0ea5e9;
+  --color-tourism-gold: #f59e0b;
+  --color-tourism-green: #10b981;
+  --color-tourism-orange: #f97316;
+  --color-tourism-purple: #8b5cf6;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+  --color-tourism-blue: var(--color-tourism-blue);
+  --color-tourism-gold: var(--color-tourism-gold);
+  --color-tourism-green: var(--color-tourism-green);
+  --color-tourism-orange: var(--color-tourism-orange);
+  --color-tourism-purple: var(--color-tourism-purple);
+  --font-arabic: Noto Sans Arabic, Arial, sans-serif;
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground font-arabic;
+  }
+}
+
+@layer utilities {
+  .bg-tourism-gradient {
+    background-image: linear-gradient(135deg, #0ea5e9 0%, #8b5cf6 50%, #f59e0b 100%);
+  }
+
+  .bg-card-gradient {
+    background-image: linear-gradient(135deg, rgba(14, 165, 233, 0.1) 0%, rgba(139, 92, 246, 0.1) 100%);
+  }
+
+  @keyframes accordion-down {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--radix-accordion-content-height);
+    }
+  }
+
+  @keyframes accordion-up {
+    from {
+      height: var(--radix-accordion-content-height);
+    }
+    to {
+      height: 0;
+    }
+  }
+
+  @keyframes fade-in {
+    0% {
+      opacity: 0;
+      transform: translateY(10px);
+    }
+    100% {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+
+  @keyframes slideDown {
+    from {
+      height: 0;
+    }
+    to {
+      height: var(--radix-collapsible-content-height);
+    }
+  }
+
+  @keyframes slideUp {
+    from {
+      height: var(--radix-collapsible-content-height);
+    }
+    to {
+      height: 0;
+    }
+  }
+  .animate-accordion-down {
+    animation: accordion-down 0.2s ease-out;
+  }
+
+  .animate-accordion-up {
+    animation: accordion-up 0.2s ease-out;
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.3s ease-out;
+  }
+}
